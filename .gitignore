@@ -1,0 +1,17 @@
+.idea/
+bin/
+obj/
+packages/
+*.user
+*.suo
+/shelf/
+/workspace.xml
+/contentModel.xml
+/modules.xml
+/projectSettingsUpdater.xml
+/dataSources/
+/dataSources.local.xml
+/httpRequests/
+*.log
+*.tmp
+out/
