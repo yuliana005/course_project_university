@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "University", "University\University.csproj", "{F3DDF0A6-FA6B-4889-8EE2-4A5369DC145C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "University.DesktopDB", "University.DesktopDB\University.DesktopDB.csproj", "{5CC493B9-5A0F-4CB5-9C8B-0D3626732BBC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3DDF0A6-FA6B-4889-8EE2-4A5369DC145C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3DDF0A6-FA6B-4889-8EE2-4A5369DC145C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3DDF0A6-FA6B-4889-8EE2-4A5369DC145C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3DDF0A6-FA6B-4889-8EE2-4A5369DC145C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CC493B9-5A0F-4CB5-9C8B-0D3626732BBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CC493B9-5A0F-4CB5-9C8B-0D3626732BBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CC493B9-5A0F-4CB5-9C8B-0D3626732BBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CC493B9-5A0F-4CB5-9C8B-0D3626732BBC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

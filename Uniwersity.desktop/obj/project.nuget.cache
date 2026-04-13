@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "4boMGS6b/Zs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dad91\\RiderProjects\\University\\Uniwersity.desktop\\Uniwersity.desktop.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dad91\\.nuget\\packages\\system.io.pipelines\\10.0.5\\system.io.pipelines.10.0.5.nupkg.sha512",
+    "C:\\Users\\dad91\\.nuget\\packages\\system.net.http.json\\10.0.5\\system.net.http.json.10.0.5.nupkg.sha512",
+    "C:\\Users\\dad91\\.nuget\\packages\\system.text.encodings.web\\10.0.5\\system.text.encodings.web.10.0.5.nupkg.sha512",
+    "C:\\Users\\dad91\\.nuget\\packages\\system.text.json\\10.0.5\\system.text.json.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

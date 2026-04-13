@@ -1,0 +1,21 @@
+# Rider / Visual Studio
+.idea/
+.vs/
+*.user
+*.suo
+
+# Build results
+bin/
+obj/
+out/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Rider internal
+*.DotSettings.user
+
+# Others
+*.log
+*.tmp
